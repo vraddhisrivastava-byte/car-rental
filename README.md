@@ -1,2 +1,2 @@
-# car-rental
+# Car-Rental-System
 my first project in cpp
